@@ -21,7 +21,7 @@ iframe{border:0;width:100%;height:100%;background:#fff}
 <iframe id="app" title="منصة متابعة الحلقات" allow="clipboard-write"></iframe>
 <div id="load" class="load" role="status"><div class="ring"><i></i><i></i></div><div>منصة متابعة الحلقات…</div></div>
 <script>
-var URL_APP = 'PUT_YOUR_WEB_APP_URL_HERE';   // الصق هنا لينك المنصة اللي بينتهي بـ /exec
+var URL_APP = 'https://script.google.com/macros/s/AKfycbwXibvHeEBtpAV2hUgdm7fUUahGXjGZe8s34PIEByWfHFIFECmhCYdfzI0Nqv3rx3gT/exec';   // الصق هنا لينك المنصة اللي بينتهي بـ /exec
 var app = document.getElementById('app'), load = document.getElementById('load');
 function done(){ load.classList.add('out'); }
 app.onload = function(){ setTimeout(done, 3000); };
