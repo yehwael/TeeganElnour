@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e7a9c">
+<title>منصة متابعة الحلقات</title>
+<style>
+html,body{margin:0;height:100%;background:#1e7a9c}
+body{padding-top:env(safe-area-inset-top);box-sizing:border-box}
+iframe{border:0;width:100%;height:100%;background:#fff}
+.load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#1e7a9c;color:#fff;font:700 15px Tahoma,sans-serif;transition:opacity .5s,transform .5s}
+.load.out{opacity:0;transform:scale(1.08);pointer-events:none}
+.ring{position:relative;width:110px;height:110px}
+.ring i{position:absolute;inset:0;border-radius:50%;border:4px solid transparent;border-top-color:#fff;border-bottom-color:#fff;animation:spin 1.4s linear infinite}
+.ring i+i{inset:14px;border-color:transparent #ffd166;animation-direction:reverse;animation-duration:1s}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<iframe id="app" title="منصة متابعة الحلقات" allow="clipboard-write"></iframe>
+<div id="load" class="load" role="status"><div class="ring"><i></i><i></i></div><div>منصة متابعة الحلقات…</div></div>
+<script>
+var URL_APP = 'PUT_YOUR_WEB_APP_URL_HERE';   // الصق هنا لينك المنصة اللي بينتهي بـ /exec
+var app = document.getElementById('app'), load = document.getElementById('load');
+function done(){ load.classList.add('out'); }
+app.onload = function(){ setTimeout(done, 3000); };
+setTimeout(done, 25000);
+app.src = URL_APP;
+</script>
+</body>
+</html>
