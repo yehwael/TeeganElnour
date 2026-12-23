@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1e7a9c">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <title>منصة متابعة الحلقات</title>
 <style>
 html,body{margin:0;height:100%;background:#1e7a9c}
@@ -20,6 +22,7 @@ iframe{border:0;width:100%;height:100%;background:#fff}
 <body>
 <iframe id="app" title="منصة متابعة الحلقات" allow="clipboard-write"></iframe>
 <div id="load" class="load" role="status"><div class="ring"><i></i><i></i></div><div>منصة متابعة الحلقات…</div></div>
+<div id="load" class="load" role="status"><div class="ring"><i></i><i></i><img src="icon.png" alt=""></div><div>متابعة الحلقات <span class="dots"><span>•</span><span>•</span><span>•</span></span></div></div>
 <script>
 var URL_APP = 'https://script.google.com/macros/s/AKfycbwXibvHeEBtpAV2hUgdm7fUUahGXjGZe8s34PIEByWfHFIFECmhCYdfzI0Nqv3rx3gT/exec';   // الصق هنا لينك المنصة اللي بينتهي بـ /exec
 var app = document.getElementById('app'), load = document.getElementById('load');
